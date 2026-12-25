@@ -1,0 +1,16 @@
+{
+  "peak_anomaly": 0.4766438881752547,
+  "peak_anomaly_pct": 83.62088555933961,
+  "peak_date": "2008-08-28 00:45:00",
+  "peak_event": 1.0466496767853448,
+  "peak_baseline_mean": 0.5700057886100901,
+  "onset_date": "2008-08-20 00:30:01",
+  "onset_lag_days": 13,
+  "duration_steps": 5,
+  "duration_longest_steps": 5,
+  "duration_days": 38.5,
+  "first_above": "2008-08-20 00:30:01",
+  "last_above": "2008-09-21 00:30:00",
+  "threshold_std": 1.0,
+  "n_event_steps": 13
+}

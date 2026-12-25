@@ -1,0 +1,43 @@
+{
+  "chlorophyll": [
+    "MODIS_Aqua_L2_Chlorophyll_A",
+    "MODIS_Terra_L2_Chlorophyll_A",
+    "VIIRS_SNPP_L2_Chlorophyll_A",
+    "MERIS_ENVISAT_Chlorophyll_a",
+    "OCI_PACE_Chlorophyll_a",
+    "S3A_OLCI_Chlorophyll_a",
+    "S3B_OLCI_Chlorophyll_a",
+    "SEAWIFS_ORBVIEW-2_MLAC_Chlorophyll_a",
+    "SEAWIFS_ORBVIEW-2_GAC_Chlorophyll_a",
+    "VIIRS_NOAA20_Chlorophyll_a",
+    "VIIRS_NOAA21_Chlorophyll_a",
+    "OCO-2_Solar_Induced_Florescence_Blended",
+    "OCO-3_Solar_Induced_Florescence_Blended",
+    "OCO-2_Solar_Induced_Florescence_757nm",
+    "OCO-3_Solar_Induced_Florescence_757nm",
+    "OCO-2_Solar_Induced_Florescence_771nm",
+    "OCO-3_Solar_Induced_Florescence_771nm"
+  ],
+  "so2": [
+    "MERRA2_SO2_Column_Mass_Density_Monthly",
+    "MLS_SO2_147hPa_Day",
+    "MLS_SO2_147hPa_Night",
+    "OMI_SO2_Lower_Troposphere",
+    "OMPS_NOAA20_SO2_Lower_Troposphere",
+    "OMPS_SO2_Lower_Troposphere",
+    "OMI_SO2_Middle_Troposphere",
+    "OMPS_NOAA20_SO2_Middle_Troposphere",
+    "OMPS_SO2_Middle_Troposphere",
+    "OMI_SO2_Planetary_Boundary_Layer",
+    "OMPS_NOAA20_SO2_Planetary_Boundary_Layer",
+    "OMPS_SO2_Planetary_Boundary_Layer",
+    "AIRS_Prata_SO2_Index_Day",
+    "AIRS_Prata_SO2_Index_Night",
+    "OMI_SO2_Upper_Troposphere_and_Stratosphere",
+    "OMPS_NOAA20_SO2_Upper_Troposphere_and_Stratosphere",
+    "OMPS_SO2_Upper_Troposphere_and_Stratosphere"
+  ],
+  "chlorophyll_preferred": "MODIS_Aqua_L2_Chlorophyll_A",
+  "so2_preferred": "AIRS_Prata_SO2_Index_Day",
+  "error": null
+}
